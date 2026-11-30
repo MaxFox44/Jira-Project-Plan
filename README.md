@@ -1,4 +1,4 @@
-# Jira project plan
+# Jira-Project-Plan
 Five-stage project plan in Jira, demonstrating project documentation, task breakdown, progress tracking and timeline planning
 
 ## List view
